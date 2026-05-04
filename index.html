@@ -1,0 +1,1508 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Teoria Musical — Do Zero ao Avançado</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;0,8..60,600;1,8..60,300&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+
+    <div class="progress-bar" id="progress"></div>
+
+    <button class="menu-btn" onclick="document.getElementById('sidebar').classList.toggle('open')">☰</button>
+
+    <!-- SIDEBAR -->
+    <nav id="sidebar">
+    <div class="sidebar-header">
+        <div class="sidebar-logo">♩ Teoria Musical</div>
+        <div class="sidebar-sub">Do Zero ao Avançado · PT-BR</div>
+    </div>
+    <div class="sidebar-nav">
+        <div class="nav-section-label">Índice</div>
+        <a class="nav-item active" href="#cap0"><span class="nav-num">00</span>Introdução</a>
+        <a class="nav-item" href="#cap1"><span class="nav-num">01</span>Fundamentos do Som</a>
+        <a class="nav-item" href="#cap2"><span class="nav-num">02</span>Intervalos</a>
+        <a class="nav-item" href="#cap3"><span class="nav-num">03</span>Escalas</a>
+        <a class="nav-item" href="#cap4"><span class="nav-num">04</span>Tonalidade e Tom</a>
+        <a class="nav-item" href="#cap5"><span class="nav-num">05</span>Formação de Acordes</a>
+        <a class="nav-item" href="#cap6"><span class="nav-num">06</span>Campo Harmônico</a>
+        <a class="nav-item" href="#cap7"><span class="nav-num">07</span>Funções Harmônicas</a>
+        <a class="nav-item" href="#cap8"><span class="nav-num">08</span>Harmonização</a>
+        <a class="nav-item" href="#cap9"><span class="nav-num">09</span>Modos</a>
+        <a class="nav-item" href="#cap10"><span class="nav-num">10</span>Harmonia Avançada</a>
+        <a class="nav-item" href="#fontes"><span class="nav-num">★</span>Fontes & Recursos</a>
+    </div>
+    </nav>
+
+    <!-- MAIN -->
+    <main id="main">
+
+    <!-- HERO -->
+    <div class="hero" id="cap0">
+        <div class="hero-eyebrow">Guia Completo · Versão 1.0</div>
+        <h1>Teoria Musical<br /><em>Do Zero ao Avançado</em></h1>
+        <p class="hero-desc">
+        Um guia detalhado e progressivo para quem está começando no violão, baixo ou qualquer instrumento. 
+        Cada conceito é explicado do zero, com exemplos práticos e aplicação direta no instrumento.
+        </p>
+        <div class="hero-tags">
+        <span class="tag">Violão</span>
+        <span class="tag">Baixo</span>
+        <span class="tag">Teclado</span>
+        <span class="tag">Teoria Musical</span>
+        <span class="tag">Harmonia</span>
+        <span class="tag">Campo Harmônico</span>
+        <span class="tag">Iniciante ao Avançado</span>
+        </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════
+        CAPÍTULO 1 — FUNDAMENTOS DO SOM
+    ════════════════════════════════════════ -->
+    <section class="chapter" id="cap1">
+        <div class="chapter-header">
+        <div class="chapter-num">Capítulo 01</div>
+        <h2>Fundamentos do Som</h2>
+        <p class="chapter-intro">
+            Antes de falar qualquer nota musical, precisamos entender o que o som <em>é</em> — 
+            fisicamente e musicalmente. Essa base explica tudo que vem depois.
+        </p>
+        </div>
+
+        <h3>O que é o Som?</h3>
+        <p>
+        O som é uma <strong>vibração que se propaga pelo ar</strong>. Quando você toca uma corda de violão, ela vibra; 
+        essa vibração movimenta as moléculas de ar ao redor, que chegam ao seu ouvido como uma onda.
+        </p>
+        <p>
+        Toda onda sonora tem três características fundamentais que determinam como ouvimos um som:
+        </p>
+
+        <div class="box example">
+        <div class="box-title">As 3 Propriedades do Som</div>
+        <p><strong>1. Frequência (Hz)</strong> — Determina o <em>tom</em> (grave ou agudo). Quanto mais rápida a vibração, mais agudo o som. Ex: a nota Lá padrão vibra a 440Hz — 440 vezes por segundo.</p>
+        <p><strong>2. Amplitude</strong> — Determina o <em>volume</em> (forte ou fraco). Uma corda puxada com mais força vibra com maior amplitude.</p>
+        <p><strong>3. Timbre</strong> — Determina a <em>cor</em> do som. É por isso que um violão e um piano tocando a mesma nota soam diferentes. O timbre vem das harmônicas (frequências extras) que cada instrumento produz junto com a nota principal.</p>
+        </div>
+
+        <h3>O que é uma Nota Musical?</h3>
+        <p>
+        Uma <strong>nota musical</strong> é um som com frequência definida e estável. Nem todo som é uma nota — 
+        o barulho de um carro, por exemplo, não tem frequência definida; é apenas ruído. 
+        Uma nota é um som "organizado" que o ouvido humano consegue identificar como tendo um "nome".
+        </p>
+
+        <h3>As 7 Notas Naturais</h3>
+        <p>
+        A música ocidental (a que usamos no violão, baixo, pop, rock, samba, MPB) é construída sobre 
+        <strong>7 notas naturais</strong>, que formam o alfabeto musical:
+        </p>
+
+        <div class="note-grid">
+        <div class="note-card natural"><button class="note-btn"><div class="note-name">Dó</div><div class="note-sub">C</div></button></div>
+        <div class="note-card natural"><button class="note-btn"><div class="note-name">Ré</div><div class="note-sub">D</div></button></div>
+        <div class="note-card natural"><button class="note-btn"><div class="note-name">Mi</div><div class="note-sub">E</div></button></div>
+        <div class="note-card natural"><button class="note-btn"><div class="note-name">Fá</div><div class="note-sub">F</div></button></div>
+        <div class="note-card natural"><button class="note-btn"><div class="note-name">Sol</div><div class="note-sub">G</div></button></div>
+        <div class="note-card natural"><button class="note-btn"><div class="note-name">Lá</div><div class="note-sub">A</div></button></div>
+        <div class="note-card natural"><button class="note-btn"><div class="note-name">Si</div><div class="note-sub">B</div></button></div>
+        </div>
+
+        <p>
+        As letras entre parênteses são a <strong>notação americana/inglesa</strong>, muito usada em cifras 
+        de violão e baixo. Você vai ver C, D, E, F, G, A, B nas cifras das músicas.
+        </p>
+
+        <div class="box analogy">
+        <div class="box-title">Analogia do Alfabeto</div>
+        <p>
+            Pense nas 7 notas como as 7 vogais do alfabeto musical. Com elas (e suas variações), 
+            você constrói toda a música — assim como com letras você constrói palavras, 
+            frases e histórias.
+        </p>
+        </div>
+
+        <h3>As 12 Notas da Escala Cromática</h3>
+        <p>
+        Além das 7 naturais, existem 5 notas <strong>alteradas</strong> — chamadas de <em>sustenidos (♯)</em> 
+        e <em>bemóis (♭)</em>. Juntas, as 7 naturais e as 5 alteradas formam as <strong>12 notas</strong> que existem 
+        na música ocidental. Isso é chamado de <strong>escala cromática</strong>.
+        </p>
+
+        <div class="note-grid">
+        <div class="note-card natural"><button class="note-btn"><div class="note-name">Dó</div><div class="note-sub">C</div></button></div>
+        <div class="note-card sharp"><button class="note-btn"><div class="note-name">Dó♯</div><div class="note-sub">C# / D♭</div></button></div>
+        <div class="note-card natural"><button class="note-btn"><div class="note-name">Ré</div><div class="note-sub">D</div></button></div>
+        <div class="note-card sharp"><button class="note-btn"><div class="note-name">Ré♯</div><div class="note-sub">D# / E♭</div></button></div>
+        <div class="note-card natural"><button class="note-btn"><div class="note-name">Mi</div><div class="note-sub">E</div></button></div>
+        <div class="note-card natural"><button class="note-btn"><div class="note-name">Fá</div><div class="note-sub">F</div></button></div>
+        <div class="note-card sharp"><button class="note-btn"><div class="note-name">Fá♯</div><div class="note-sub">F# / G♭</div></button></div>
+        <div class="note-card natural"><button class="note-btn"><div class="note-name">Sol</div><div class="note-sub">G</div></button></div>
+        <div class="note-card sharp"><button class="note-btn"><div class="note-name">Sol♯</div><div class="note-sub">G# / A♭</div></button></div>
+        <div class="note-card natural"><button class="note-btn"><div class="note-name">Lá</div><div class="note-sub">A</div></button></div>
+        <div class="note-card sharp"><button class="note-btn"><div class="note-name">Lá♯</div><div class="note-sub">A# / B♭</div></button></div>
+        <div class="note-card natural"><button class="note-btn"><div class="note-name">Si</div><div class="note-sub">B</div></button></div>
+        </div>
+
+        <div class="box tip">
+        <div class="box-title">Dica Importante</div>
+        <p>
+            Repare que <strong>não existe</strong> Mi♯/Fá♭ nem Si♯/Dó♭ na prática comum — 
+            entre Mi e Fá há apenas 1 semitom (meio passo), assim como entre Si e Dó. 
+            Essa irregularidade é a chave para entender escalas e acordes mais tarde.
+        </p>
+        </div>
+
+        <h3>Tom e Semitom — a menor unidade da música</h3>
+        <p>
+        A menor distância entre duas notas se chama <strong>semitom</strong>. Dois semitons formam um <strong>tom</strong>. 
+        Na guitarra/violão, cada traste equivale a <strong>1 semitom</strong>. 
+        No teclado, cada tecla (branca ou preta) adjacente é também 1 semitom.
+        </p>
+
+        <div class="tbl-wrap">
+        <table>
+            <thead>
+            <tr><th>Distância</th><th>Nome</th><th>No violão</th><th>Exemplo</th></tr>
+            </thead>
+            <tbody>
+            <tr><td>½ tom</td><td>Semitom</td><td>1 traste</td><td>Dó → Dó♯</td></tr>
+            <tr><td>1 tom</td><td>Tom</td><td>2 trastes</td><td>Dó → Ré</td></tr>
+            <tr><td>1½ tom</td><td>Tom e meio</td><td>3 trastes</td><td>Dó → Ré♯</td></tr>
+            </tbody>
+        </table>
+        </div>
+
+        <div class="box instrument">
+        <div class="box-title">Aplicação no Violão e Baixo</div>
+        <p>
+            No violão, a 1ª corda solta (Mi) → 1º traste = Fá → 2º traste = Fá♯ → 3º traste = Sol... 
+            Cada traste que você sobe é exatamente 1 semitom a mais. O braço do violão é literalmente 
+            a escala cromática visualizada de forma física. O mesmo vale para o baixo.
+        </p>
+        </div>
+    </section>
+
+    <hr class="chapter-divider" />
+
+    <!-- ═══════════════════════════════════════
+        CAPÍTULO 2 — INTERVALOS
+    ════════════════════════════════════════ -->
+    <section class="chapter" id="cap2">
+        <div class="chapter-header">
+        <div class="chapter-num">Capítulo 02</div>
+        <h2>Intervalos</h2>
+        <p class="chapter-intro">
+            O conceito mais ignorado por iniciantes e o mais fundamental de todos. 
+            Acordes, escalas e harmonia — tudo é construído sobre intervalos.
+        </p>
+        </div>
+
+        <h3>O que é um Intervalo?</h3>
+        <p>
+        Um <strong>intervalo</strong> é a distância entre duas notas. Quando você ouve duas notas, 
+        o que dá a elas aquele "sabor" — tenso, relaxado, alegre, triste — 
+        é o intervalo entre elas.
+        </p>
+
+        <div class="box analogy">
+        <div class="box-title">Analogia da Culinária</div>
+        <p>
+            Assim como a diferença entre uma receita doce e uma salgada vem dos ingredientes e suas 
+            proporções, a diferença entre um acorde alegre e um triste vem dos intervalos que o compõem. 
+            Dominar intervalos é dominar os "ingredientes" da música.
+        </p>
+        </div>
+
+        <h3>Tabela Completa de Intervalos</h3>
+        <p>Os intervalos têm nomes baseados na <strong>quantidade de notas</strong> que os compõem e na <strong>qualidade</strong> 
+        (maior, menor, justo, aumentado, diminuto):</p>
+
+        <div class="tbl-wrap">
+        <table>
+            <thead>
+            <tr><th>Semitons</th><th>Nome do Intervalo</th><th>Sigla</th><th>Exemplo (a partir de Dó)</th><th>Sensação</th></tr>
+            </thead>
+            <tbody>
+            <tr><td>0</td><td>Uníssono</td><td>1J</td><td>Dó → Dó</td><td>Idêntico</td></tr>
+            <tr><td>1</td><td>Segunda menor</td><td>2m</td><td>Dó → Dó♯</td><td>Tenso, dissonante</td></tr>
+            <tr><td>2</td><td>Segunda maior</td><td>2M</td><td>Dó → Ré</td><td>Próximo, suave</td></tr>
+            <tr><td>3</td><td>Terça menor</td><td>3m</td><td>Dó → Ré♯</td><td>Melancólico, triste</td></tr>
+            <tr><td>4</td><td>Terça maior</td><td>3M</td><td>Dó → Mi</td><td>Alegre, estável</td></tr>
+            <tr><td>5</td><td>Quarta justa</td><td>4J</td><td>Dó → Fá</td><td>Neutro, sólido</td></tr>
+            <tr><td>6</td><td>Trítono</td><td>4A / 5d</td><td>Dó → Fá♯</td><td>Muito tenso, instável</td></tr>
+            <tr><td>7</td><td>Quinta justa</td><td>5J</td><td>Dó → Sol</td><td>Poderoso, vazio</td></tr>
+            <tr><td>8</td><td>Sexta menor</td><td>6m</td><td>Dó → Sol♯</td><td>Dramático, saudoso</td></tr>
+            <tr><td>9</td><td>Sexta maior</td><td>6M</td><td>Dó → Lá</td><td>Doce, brilhante</td></tr>
+            <tr><td>10</td><td>Sétima menor</td><td>7m</td><td>Dó → Lá♯</td><td>Tenso, bluesy</td></tr>
+            <tr><td>11</td><td>Sétima maior</td><td>7M</td><td>Dó → Si</td><td>Muito tenso, quer resolver</td></tr>
+            <tr><td>12</td><td>Oitava justa</td><td>8J</td><td>Dó → Dó (oitava)</td><td>Completo, resolvido</td></tr>
+            </tbody>
+        </table>
+        </div>
+
+        <h3>Por que a Oitava é Especial?</h3>
+        <p>
+        Quando uma nota sobe 12 semitons, ela chega a uma oitava — uma nota com o <strong>dobro da frequência</strong> 
+        da original. Um Lá de 440Hz sobe para um Lá de 880Hz. Apesar de serem frequências diferentes, 
+        o ouvido humano percebe as duas como "a mesma nota", só que em registros diferentes.
+        </p>
+        <p>
+        Por isso, as notas se <strong>repetem em ciclo</strong>: depois do Si, voltamos ao Dó (uma oitava acima). 
+        Essa circularidade é o que torna possível construir toda a teoria musical.
+        </p>
+
+        <h3>Intervalos Harmônicos vs. Melódicos</h3>
+
+        <div class="tbl-wrap">
+        <table>
+            <thead><tr><th>Tipo</th><th>Definição</th><th>Exemplo prático</th></tr></thead>
+            <tbody>
+            <tr>
+                <td><strong>Melódico</strong></td>
+                <td>Duas notas tocadas <em>uma depois da outra</em></td>
+                <td>Uma melodia, linha de baixo, solos</td>
+            </tr>
+            <tr>
+                <td><strong>Harmônico</strong></td>
+                <td>Duas notas tocadas <em>ao mesmo tempo</em></td>
+                <td>Acordes, palhetadas no violão</td>
+            </tr>
+            </tbody>
+        </table>
+        </div>
+
+        <h3>Por que Intervalos São a Base de Tudo?</h3>
+        <p>
+        Toda escala é uma sequência de intervalos específicos. 
+        Todo acorde é um conjunto de intervalos empilhados. 
+        Toda progressão harmônica é o movimento entre esses intervalos. 
+        Quando você entender intervalos, você vai começar a <em>ouvir a música diferente</em> — 
+        vai identificar por que um acorde é maior ou menor, por que uma melodia soa alegre ou triste.
+        </p>
+
+        <div class="box instrument">
+        <div class="box-title">No Violão e no Baixo</div>
+        <p>
+            No violão, uma <strong>terça maior</strong> (4 semitons) subindo da corda 6 para a corda 5 está 
+            na mesma posição que na corda 1 para a 2. Aprender os intervalos no braço é 
+            aprender a se mover pelo instrumento sem depender de decorar posições individualmente.
+            No baixo, tocar um intervalo de <strong>quinta justa</strong> dá aquele som cheio e "rootsy" 
+            que você ouve em linhas de rock e reggae.
+        </p>
+        </div>
+    </section>
+
+    <hr class="chapter-divider" />
+
+    <!-- ═══════════════════════════════════════
+        CAPÍTULO 3 — ESCALAS
+    ════════════════════════════════════════ -->
+    <section class="chapter" id="cap3">
+        <div class="chapter-header">
+        <div class="chapter-num">Capítulo 03</div>
+        <h2>Escalas</h2>
+        <p class="chapter-intro">
+            Uma escala é uma seleção organizada de notas. Ela define o "universo de notas" 
+            que uma música habita — e determina seu caráter emocional.
+        </p>
+        </div>
+
+        <h3>O que é uma Escala?</h3>
+        <p>
+        Das 12 notas disponíveis, a música geralmente não usa todas ao mesmo tempo. 
+        Uma <strong>escala</strong> é uma seleção de 5 a 8 notas dessas 12, 
+        organizadas em ordem ascendente ou descendente, com intervalos específicos entre elas.
+        </p>
+        <p>
+        Pense como uma paleta de tinta: de todas as cores existentes, você escolhe algumas 
+        para um quadro específico. O violão tem acesso a todas as 12 notas, mas quando você 
+        toca em uma tonalidade, geralmente usa as 7 notas daquela escala.
+        </p>
+
+        <h3>A Escala Maior — a mais importante</h3>
+        <p>
+        A <strong>escala maior</strong> é a base de toda a teoria musical ocidental. 
+        Ela tem 7 notas e é construída seguindo esta <strong>fórmula exata de tons e semitons</strong>:
+        </p>
+
+        <div class="box example">
+        <div class="box-title">Fórmula da Escala Maior</div>
+        <p style="font-family:'JetBrains Mono',monospace; font-size:15px; color: var(--gold-light);">
+            Tom – Tom – Semitom – Tom – Tom – Tom – Semitom
+        </p>
+        <p style="margin-top:10px; color: var(--text-muted);">
+            Abreviado: <strong>T T S T T T S</strong><br/>
+            Ou em números de semitons: <strong>2 2 1 2 2 2 1</strong>
+        </p>
+        </div>
+
+        <p>
+        Aplicando a fórmula a partir de <strong>Dó</strong>:
+        </p>
+
+        <div class="scale-row">
+        <div class="scale-cell root"><div class="sc-note">Dó</div><div class="sc-deg">1º grau</div><div class="sc-step">+T</div></div>
+        <div class="scale-cell"><div class="sc-note">Ré</div><div class="sc-deg">2º grau</div><div class="sc-step">+T</div></div>
+        <div class="scale-cell"><div class="sc-note">Mi</div><div class="sc-deg">3º grau</div><div class="sc-step">+S</div></div>
+        <div class="scale-cell"><div class="sc-note">Fá</div><div class="sc-deg">4º grau</div><div class="sc-step">+T</div></div>
+        <div class="scale-cell"><div class="sc-note">Sol</div><div class="sc-deg">5º grau</div><div class="sc-step">+T</div></div>
+        <div class="scale-cell"><div class="sc-note">Lá</div><div class="sc-deg">6º grau</div><div class="sc-step">+T</div></div>
+        <div class="scale-cell"><div class="sc-note">Si</div><div class="sc-deg">7º grau</div><div class="sc-step">+S</div></div>
+        <div class="scale-cell root"><div class="sc-note">Dó</div><div class="sc-deg">8º (oitava)</div><div class="sc-step">fim</div></div>
+        </div>
+
+        <p>
+        Dó maior é a única escala maior que usa apenas notas naturais — nenhum sustenido ou bemol. 
+        Por isso ela é sempre o ponto de partida no aprendizado.
+        </p>
+
+        <h4>Escala de Sol Maior (um sustenido)</h4>
+        <div class="scale-row">
+        <div class="scale-cell root"><div class="sc-note">Sol</div><div class="sc-deg">1º</div><div class="sc-step">+T</div></div>
+        <div class="scale-cell"><div class="sc-note">Lá</div><div class="sc-deg">2º</div><div class="sc-step">+T</div></div>
+        <div class="scale-cell"><div class="sc-note">Si</div><div class="sc-deg">3º</div><div class="sc-step">+S</div></div>
+        <div class="scale-cell"><div class="sc-note">Dó</div><div class="sc-deg">4º</div><div class="sc-step">+T</div></div>
+        <div class="scale-cell"><div class="sc-note">Ré</div><div class="sc-deg">5º</div><div class="sc-step">+T</div></div>
+        <div class="scale-cell"><div class="sc-note">Mi</div><div class="sc-deg">6º</div><div class="sc-step">+T</div></div>
+        <div class="scale-cell"><div class="sc-note">Fá♯</div><div class="sc-deg">7º</div><div class="sc-step">+S</div></div>
+        <div class="scale-cell root"><div class="sc-note">Sol</div><div class="sc-deg">8º</div><div class="sc-step">fim</div></div>
+        </div>
+
+        <div class="box tip">
+        <div class="box-title">Perceba o padrão</div>
+        <p>
+            Sol maior precisa de Fá♯ para manter a fórmula TTSTTTS. Se usasse Fá natural, 
+            o último intervalo seria um tom, quebrando a fórmula. A fórmula é o que 
+            <em>define</em> o som de "maior" — não as notas em si.
+        </p>
+        </div>
+
+        <h3>A Escala Menor Natural</h3>
+        <p>
+        Se a escala maior é o universo da alegria e da luz, a <strong>escala menor natural</strong> 
+        é o universo da melancolia, da profundidade, da emoção. Sua fórmula é:
+        </p>
+
+        <div class="box example">
+        <div class="box-title">Fórmula da Escala Menor Natural</div>
+        <p style="font-family:'JetBrains Mono',monospace; font-size:15px; color: var(--gold-light);">
+            T – S – T – T – S – T – T
+        </p>
+        <p style="margin-top:10px; color: var(--text-muted);">
+            Em semitons: <strong>2 1 2 2 1 2 2</strong>
+        </p>
+        </div>
+
+        <h4>Escala de Lá Menor Natural</h4>
+        <div class="scale-row">
+        <div class="scale-cell root"><div class="sc-note">Lá</div><div class="sc-deg">1º</div><div class="sc-step">+T</div></div>
+        <div class="scale-cell"><div class="sc-note">Si</div><div class="sc-deg">2º</div><div class="sc-step">+S</div></div>
+        <div class="scale-cell"><div class="sc-note">Dó</div><div class="sc-deg">3º</div><div class="sc-step">+T</div></div>
+        <div class="scale-cell"><div class="sc-note">Ré</div><div class="sc-deg">4º</div><div class="sc-step">+T</div></div>
+        <div class="scale-cell"><div class="sc-note">Mi</div><div class="sc-deg">5º</div><div class="sc-step">+S</div></div>
+        <div class="scale-cell"><div class="sc-note">Fá</div><div class="sc-deg">6º</div><div class="sc-step">+T</div></div>
+        <div class="scale-cell"><div class="sc-note">Sol</div><div class="sc-deg">7º</div><div class="sc-step">+T</div></div>
+        <div class="scale-cell root"><div class="sc-note">Lá</div><div class="sc-deg">8º</div><div class="sc-step">fim</div></div>
+        </div>
+
+        <div class="box analogy">
+        <div class="box-title">A Grande Descoberta: Lá m = Dó M (mesmas notas!)</div>
+        <p>
+            Compare: Dó maior usa <strong>Dó Ré Mi Fá Sol Lá Si</strong>.
+            Lá menor natural usa <strong>Lá Si Dó Ré Mi Fá Sol</strong>.
+            São as mesmas 7 notas, só que começando de posições diferentes!
+            Isso é o conceito de <strong>relativo</strong> — toda escala maior tem uma 
+            escala menor natural "irmã" que começa no 6º grau. Lá menor é o relativo de Dó maior.
+        </p>
+        </div>
+
+        <h3>Escalas Pentatônicas</h3>
+        <p>
+        A escala <strong>pentatônica</strong> (penta = cinco) usa apenas 5 notas da escala maior ou menor. 
+        É a favorita do rock, blues, pop e MPB porque <em>qualquer nota da pentatônica soa bem</em> 
+        sobre os acordes correspondentes — ótima para improvisos iniciais.
+        </p>
+
+        <h4>Pentatônica Menor de Lá:</h4>
+        <div class="scale-row">
+        <div class="scale-cell root"><div class="sc-note">Lá</div><div class="sc-deg">1º</div></div>
+        <div class="scale-cell"><div class="sc-note">Dó</div><div class="sc-deg">3m</div></div>
+        <div class="scale-cell"><div class="sc-note">Ré</div><div class="sc-deg">4ª</div></div>
+        <div class="scale-cell"><div class="sc-note">Mi</div><div class="sc-deg">5ª</div></div>
+        <div class="scale-cell"><div class="sc-note">Sol</div><div class="sc-deg">7m</div></div>
+        <div class="scale-cell root"><div class="sc-note">Lá</div><div class="sc-deg">8ª</div></div>
+        </div>
+
+        <div class="box instrument">
+        <div class="box-title">No Violão e no Baixo</div>
+        <p>
+            A pentatônica menor de Lá no violão é o primeiro padrão de solo que quase todo guitarrista 
+            aprende. No baixo, ela define as linhas mais comuns do rock e blues — 
+            Smoke on the Water, Seven Nation Army, Sweet Home Chicago... todas usam pentatônica.
+        </p>
+        </div>
+    </section>
+
+    <hr class="chapter-divider" />
+
+    <!-- ═══════════════════════════════════════
+        CAPÍTULO 4 — TONALIDADE E TOM
+    ════════════════════════════════════════ -->
+    <section class="chapter" id="cap4">
+        <div class="chapter-header">
+        <div class="chapter-num">Capítulo 04</div>
+        <h2>Tonalidade e Tom</h2>
+        <p class="chapter-intro">
+            Tonalidade é o "centro gravitacional" de uma música. 
+            É o que faz uma nota parecer "em casa" e outra "querendo voltar para casa".
+        </p>
+        </div>
+
+        <h3>O que é Tonalidade?</h3>
+        <p>
+        Quando dizemos que uma música está <strong>"em Dó maior"</strong>, estamos dizendo que:
+        </p>
+        <p>
+        1. O conjunto de notas usado é o da escala de Dó maior (Dó Ré Mi Fá Sol Lá Si).<br/>
+        2. A nota <strong>Dó</strong> funciona como o ponto de repouso, o "lar" da música.<br/>
+        3. Os acordes construídos sobre essas notas criam o vocabulário harmônico da música.
+        </p>
+
+        <div class="box analogy">
+        <div class="box-title">Analogia da Gravidade</div>
+        <p>
+            A nota tônica (o 1º grau, a nota que dá nome à tonalidade) age como um campo 
+            gravitacional. As outras notas "orbitam" ao redor dela. Algumas estão próximas e 
+            estáveis; outras estão longe e "querem" voltar. Quando a música resolve de volta 
+            à tônica, sentimos aquela sensação de conclusão, de "chegamos em casa".
+        </p>
+        </div>
+
+        <h3>Tonalidades Maiores e Menores</h3>
+        <p>
+        Toda tonalidade pode ser <strong>maior</strong> ou <strong>menor</strong>. 
+        Isso define o "humor" geral da música:
+        </p>
+
+        <div class="tbl-wrap">
+        <table>
+            <thead><tr><th>Tipo</th><th>Sensação geral</th><th>Exemplos populares</th></tr></thead>
+            <tbody>
+            <tr>
+                <td><strong>Maior</strong></td>
+                <td>Alegre, luminoso, energético, resoluto</td>
+                <td>Aquarela do Brasil, We Will Rock You, Happy Birthday</td>
+            </tr>
+            <tr>
+                <td><strong>Menor</strong></td>
+                <td>Melancólico, dramático, emotivo, profundo</td>
+                <td>Nothing Else Matters, Asa Branca (parte), Stairway to Heaven</td>
+            </tr>
+            </tbody>
+        </table>
+        </div>
+
+        <h3>A Armadura de Clave</h3>
+        <p>
+        Cada tonalidade tem uma <strong>armadura de clave</strong> — um conjunto fixo de 
+        sustenidos ou bemóis que definem quais notas são alteradas naquela tonalidade. 
+        No violão e no baixo, isso aparece nas cifras e nas partituras.
+        </p>
+
+        <div class="tbl-wrap">
+        <table>
+            <thead><tr><th>Tonalidade Maior</th><th>Alterações</th><th>Relativa Menor</th></tr></thead>
+            <tbody>
+            <tr><td>Dó maior</td><td>Nenhuma</td><td>Lá menor</td></tr>
+            <tr><td>Sol maior</td><td>F♯</td><td>Mi menor</td></tr>
+            <tr><td>Ré maior</td><td>F♯, C♯</td><td>Si menor</td></tr>
+            <tr><td>Lá maior</td><td>F♯, C♯, G♯</td><td>Fá♯ menor</td></tr>
+            <tr><td>Mi maior</td><td>F♯, C♯, G♯, D♯</td><td>Dó♯ menor</td></tr>
+            <tr><td>Fá maior</td><td>B♭</td><td>Ré menor</td></tr>
+            <tr><td>Si♭ maior</td><td>B♭, E♭</td><td>Sol menor</td></tr>
+            <tr><td>Mi♭ maior</td><td>B♭, E♭, A♭</td><td>Dó menor</td></tr>
+            </tbody>
+        </table>
+        </div>
+
+        <h3>Transposição</h3>
+        <p>
+        <strong>Transpor</strong> significa mover uma música de uma tonalidade para outra, 
+        mantendo as mesmas relações entre as notas. É o que acontece quando você usa uma 
+        <strong>capotraste</strong> no violão: você desloca o instrumento para uma 
+        tonalidade diferente sem mudar as formas de acordes.
+        </p>
+
+        <div class="box example">
+        <div class="box-title">Exemplo Prático de Transposição</div>
+        <p>
+            Uma música em Dó maior usando acordes <strong>C – Am – F – G</strong> transposta 
+            para Sol maior se torna <strong>G – Em – C – D</strong>. As formas mudam, 
+            mas a relação entre os acordes (I – VIm – IV – V) é idêntica.
+        </p>
+        </div>
+
+        <div class="box instrument">
+        <div class="box-title">Por que isso importa no violão?</div>
+        <p>
+            Muitos iniciantes aprendem acordes como fórmulas decoradas. Com tonalidade, 
+            você entende que <strong>C, G, D, E, A</strong> são todas tonalidades de violão 
+            "abertas" (fáceis) porque usam cordas soltas. Quando uma música está em Si♭ 
+            (difícil no violão sem capotraste), você pode usar a capotraste no 3º traste 
+            e tocar como se fosse Sol — mesma sensação, tonalidade diferente.
+        </p>
+        </div>
+    </section>
+
+    <hr class="chapter-divider" />
+
+    <!-- ═══════════════════════════════════════
+        CAPÍTULO 5 — FORMAÇÃO DE ACORDES
+    ════════════════════════════════════════ -->
+    <section class="chapter" id="cap5">
+        <div class="chapter-header">
+        <div class="chapter-num">Capítulo 05</div>
+        <h2>Formação de Acordes</h2>
+        <p class="chapter-intro">
+            Um acorde é quando três ou mais notas soam ao mesmo tempo. 
+            Mas não é qualquer combinação — existe uma lógica clara por trás de cada acorde.
+        </p>
+        </div>
+
+        <h3>O que é um Acorde?</h3>
+        <p>
+        Um <strong>acorde</strong> é um conjunto de pelo menos 3 notas tocadas simultaneamente. 
+        O tipo mais básico é a <strong>tríade</strong> — 3 notas construídas empilhando terças.
+        </p>
+
+        <div class="box analogy">
+        <div class="box-title">Analogia do Cubo de Blocos</div>
+        <p>
+            Imagine que as notas são blocos de LEGO. Um acorde é uma estrutura construída 
+            colocando blocos em certas posições acima do primeiro. A <strong>distância</strong> entre 
+            cada bloco (terça maior ou menor) determina o tipo do acorde.
+        </p>
+        </div>
+
+        <h3>Como um Acorde é Formado (Tríades)</h3>
+        <p>
+        Para construir uma tríade, pegamos uma nota (a <strong>fundamental</strong>), 
+        adicionamos uma <strong>terça</strong> e depois uma <strong>quinta</strong> acima dela.
+        Existem 4 tipos básicos de tríade:
+        </p>
+
+        <div class="tbl-wrap">
+        <table>
+            <thead>
+            <tr><th>Tipo</th><th>Fórmula (intervalos)</th><th>Exemplo em Dó</th><th>Símbolo</th><th>Sensação</th></tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td><strong>Maior</strong></td>
+                <td>3M + 3m (= 5J total)</td>
+                <td>Dó – Mi – Sol</td>
+                <td>C</td>
+                <td>Alegre, estável</td>
+            </tr>
+            <tr>
+                <td><strong>Menor</strong></td>
+                <td>3m + 3M (= 5J total)</td>
+                <td>Dó – Ré♯ – Sol</td>
+                <td>Cm</td>
+                <td>Triste, introspectivo</td>
+            </tr>
+            <tr>
+                <td><strong>Diminuto</strong></td>
+                <td>3m + 3m (= 5d total)</td>
+                <td>Dó – Ré♯ – Fá♯</td>
+                <td>C°</td>
+                <td>Tenso, instável</td>
+            </tr>
+            <tr>
+                <td><strong>Aumentado</strong></td>
+                <td>3M + 3M (= 5A total)</td>
+                <td>Dó – Mi – Sol♯</td>
+                <td>C+</td>
+                <td>Suspenso, misterioso</td>
+            </tr>
+            </tbody>
+        </table>
+        </div>
+
+        <div class="chord-row">
+        <div class="chord-card major">
+            <div class="chord-name">C (Dó M)</div>
+            <div class="chord-notes">Dó – Mi – Sol</div>
+            <div class="chord-quality">3M + 3m | Maior</div>
+        </div>
+        <div class="chord-card minor">
+            <div class="chord-name">Cm (Dó m)</div>
+            <div class="chord-notes">Dó – Mí♭ – Sol</div>
+            <div class="chord-quality">3m + 3M | Menor</div>
+        </div>
+        <div class="chord-card dim">
+            <div class="chord-name">C° (Dó dim)</div>
+            <div class="chord-notes">Dó – Mí♭ – Sol♭</div>
+            <div class="chord-quality">3m + 3m | Diminuto</div>
+        </div>
+        </div>
+
+        <h3>Acordes com 4 Notas — as Tétrades</h3>
+        <p>
+        Além das tríades (3 notas), podemos adicionar mais uma terça acima, criando 
+        acordes de <strong>4 notas</strong> chamados <strong>tétrades</strong> ou acordes de sétima:
+        </p>
+
+        <div class="tbl-wrap">
+        <table>
+            <thead>
+            <tr><th>Acorde</th><th>Notas (em Dó)</th><th>Fórmula</th><th>Símbolo</th><th>Onde aparece</th></tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td><strong>Maior com 7ª maior</strong></td>
+                <td>Dó Mi Sol Si</td>
+                <td>1 – 3M – 5J – 7M</td>
+                <td>Cmaj7 / CM7</td>
+                <td>Bossa nova, jazz, pop</td>
+            </tr>
+            <tr>
+                <td><strong>Dominante (7ª menor)</strong></td>
+                <td>Dó Mi Sol Si♭</td>
+                <td>1 – 3M – 5J – 7m</td>
+                <td>C7</td>
+                <td>Blues, funk, cadências</td>
+            </tr>
+            <tr>
+                <td><strong>Menor com 7ª menor</strong></td>
+                <td>Dó Mi♭ Sol Si♭</td>
+                <td>1 – 3m – 5J – 7m</td>
+                <td>Cm7</td>
+                <td>Jazz, bossa, soul</td>
+            </tr>
+            <tr>
+                <td><strong>Menor com 7ª maior</strong></td>
+                <td>Dó Mi♭ Sol Si</td>
+                <td>1 – 3m – 5J – 7M</td>
+                <td>CmM7</td>
+                <td>Harmonia moderna, MPB</td>
+            </tr>
+            <tr>
+                <td><strong>Meio diminuto</strong></td>
+                <td>Dó Mi♭ Sol♭ Si♭</td>
+                <td>1 – 3m – 5d – 7m</td>
+                <td>Cm7(♭5) / Cø</td>
+                <td>Jazz, campo harm. menor</td>
+            </tr>
+            </tbody>
+        </table>
+        </div>
+
+        <h3>Inversões de Acorde</h3>
+        <p>
+        Um acorde não precisa ter sempre a fundamental no baixo. Quando mudamos qual nota fica 
+        na voz mais grave, criamos uma <strong>inversão</strong>:
+        </p>
+
+        <div class="tbl-wrap">
+        <table>
+            <thead><tr><th>Posição</th><th>Nota no Baixo</th><th>Notação (em C)</th></tr></thead>
+            <tbody>
+            <tr><td>Estado fundamental</td><td>Dó (fundamental)</td><td>C</td></tr>
+            <tr><td>1ª inversão</td><td>Mi (3ª)</td><td>C/E</td></tr>
+            <tr><td>2ª inversão</td><td>Sol (5ª)</td><td>C/G</td></tr>
+            </tbody>
+        </table>
+        </div>
+
+        <div class="box instrument">
+        <div class="box-title">No Baixo — Inversões são Fundamentais</div>
+        <p>
+            O baixista controla qual nota vai no grave. Quando o guitarrista toca C e o baixista 
+            toca Mi, criamos C/E — uma sonoridade mais suave e conectada. 
+            Isso é chamado de <strong>acorde com baixo pedal</strong> ou <strong>slash chord</strong>. 
+            O baixo tem um poder enorme sobre a harmonia.
+        </p>
+        </div>
+    </section>
+
+    <hr class="chapter-divider" />
+
+    <!-- ═══════════════════════════════════════
+        CAPÍTULO 6 — CAMPO HARMÔNICO
+    ════════════════════════════════════════ -->
+    <section class="chapter" id="cap6">
+        <div class="chapter-header">
+        <div class="chapter-num">Capítulo 06</div>
+        <h2>Campo Harmônico</h2>
+        <p class="chapter-intro">
+            O conceito que une tudo. O campo harmônico explica por que certas sequências de 
+            acordes "funcionam" e como construir progressões que soam coesas e musicais.
+        </p>
+        </div>
+
+        <h3>O que é o Campo Harmônico?</h3>
+        <p>
+        Quando você toma as 7 notas de uma escala e constrói um acorde sobre cada uma delas 
+        (usando apenas as notas da mesma escala), obtém um conjunto de <strong>7 acordes</strong> 
+        que "pertencem" àquela tonalidade. Isso é o <strong>campo harmônico</strong>.
+        </p>
+        <p>
+        Esses 7 acordes são como uma família: todos vieram da mesma escala, 
+        então todos soam bem juntos. A grande maioria das músicas usa apenas esses acordes.
+        </p>
+
+        <h3>Campo Harmônico de Dó Maior</h3>
+        <p>
+        Vamos construir um acorde sobre cada nota de Dó maior, usando apenas notas da escala:
+        </p>
+
+        <div class="degree-row">
+        <div class="degree-card tonica">
+            <div class="deg-roman">I</div>
+            <div class="deg-chord">Dó M<br/>C</div>
+            <div class="deg-func">Tônica</div>
+        </div>
+        <div class="degree-card subdominante-sub">
+            <div class="deg-roman">II</div>
+            <div class="deg-chord">Ré m<br/>Dm</div>
+            <div class="deg-func">S. subst.</div>
+        </div>
+        <div class="degree-card tonica-sub">
+            <div class="deg-roman">III</div>
+            <div class="deg-chord">Mi m<br/>Em</div>
+            <div class="deg-func">T. subst.</div>
+        </div>
+        <div class="degree-card subdominante">
+            <div class="deg-roman">IV</div>
+            <div class="deg-chord">Fá M<br/>F</div>
+            <div class="deg-func">Subdominante</div>
+        </div>
+        <div class="degree-card dominante">
+            <div class="deg-roman">V</div>
+            <div class="deg-chord">Sol M<br/>G</div>
+            <div class="deg-func">Dominante</div>
+        </div>
+        <div class="degree-card tonica-sub">
+            <div class="deg-roman">VI</div>
+            <div class="deg-chord">Lá m<br/>Am</div>
+            <div class="deg-func">T. subst.</div>
+        </div>
+        <div class="degree-card dominante">
+            <div class="deg-roman">VII</div>
+            <div class="deg-chord">Si °<br/>B°</div>
+            <div class="deg-func">D. subst.</div>
+        </div>
+        </div>
+
+        <div class="box tip">
+        <div class="box-title">A Fórmula Qualitativa — igual em TODAS as tonalidades maiores</div>
+        <p style="font-family:'JetBrains Mono',monospace; font-size:13px; color: var(--gold-light); line-height: 2;">
+            I = Maior &nbsp;|&nbsp; II = menor &nbsp;|&nbsp; III = menor &nbsp;|&nbsp; IV = Maior<br/>
+            V = Maior &nbsp;|&nbsp; VI = menor &nbsp;|&nbsp; VII = diminuto
+        </p>
+        <p style="margin-top:12px; color: var(--text-muted);">
+            Essa fórmula funciona em qualquer tonalidade maior. Em Sol maior: 
+            G – Am – Bm – C – D – Em – F°. Em Ré maior: D – Em – F♯m – G – A – Bm – C♯°.
+        </p>
+        </div>
+
+        <h3>Progressões Harmônicas Clássicas</h3>
+        <p>
+        Com os 7 acordes do campo harmônico, surgem infinitas progressões. 
+        Mas algumas são tão usadas que você vai reconhecê-las imediatamente:
+        </p>
+
+        <div class="tbl-wrap">
+        <table>
+            <thead>
+            <tr><th>Graus</th><th>Em Dó M</th><th>Em Sol M</th><th>Músicas conhecidas</th></tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td>I – IV – V – I</td>
+                <td>C – F – G – C</td>
+                <td>G – C – D – G</td>
+                <td>Twist and Shout, La Bamba, blues em geral</td>
+            </tr>
+            <tr>
+                <td>I – V – VI – IV</td>
+                <td>C – G – Am – F</td>
+                <td>G – D – Em – C</td>
+                <td>Let It Be, No Woman No Cry, Tudo Que Você Podia Ser</td>
+            </tr>
+            <tr>
+                <td>I – VI – IV – V</td>
+                <td>C – Am – F – G</td>
+                <td>G – Em – C – D</td>
+                <td>Stand By Me, Every Breath You Take</td>
+            </tr>
+            <tr>
+                <td>II – V – I</td>
+                <td>Dm – G – C</td>
+                <td>Am – D – G</td>
+                <td>Base de jazz, bossa nova, MPB sofisticada</td>
+            </tr>
+            <tr>
+                <td>I – VII – VI – V</td>
+                <td>C – B° – Am – G</td>
+                <td>—</td>
+                <td>Hit the Road Jack, descidas harmônicas</td>
+            </tr>
+            </tbody>
+        </table>
+        </div>
+
+        <h3>Campo Harmônico Menor</h3>
+        <p>
+        A escala menor também gera seu campo harmônico. A fórmula qualitativa em menor natural é:
+        </p>
+
+        <div class="box example">
+        <div class="box-title">Campo Harmônico de Lá Menor</div>
+        <p style="font-family:'JetBrains Mono',monospace; font-size:13px; line-height:2; color: var(--text);">
+            I = Am (menor) &nbsp;|&nbsp; II = B° (diminuto) &nbsp;|&nbsp; III = C (maior)<br/>
+            IV = Dm (menor) &nbsp;|&nbsp; V = Em (menor) &nbsp;|&nbsp; VI = F (maior) &nbsp;|&nbsp; VII = G (maior)
+        </p>
+        </div>
+
+        <div class="box warning">
+        <div class="box-title">Atenção: Escala Menor Harmônica</div>
+        <p>
+            Na prática, o acorde V do campo menor é quase sempre tocado como <strong>maior</strong> 
+            (Ex: E em vez de Em em Lá menor). Para isso, a escala menor <em>harmônica</em> 
+            eleva o 7º grau meio tom (Sol → Sol♯ em Lá menor), criando uma 
+            sensação de resolução mais forte. Isso é muito comum em música clássica, 
+            flamenco e no field do jazz/bossa.
+        </p>
+        </div>
+
+        <div class="box instrument">
+        <div class="box-title">Por que isso é a virada no violão?</div>
+        <p>
+            Antes do campo harmônico, você decorava acordes aleatórios para cada música. 
+            Depois, você percebe que 90% das músicas usa 4-5 acordes do mesmo campo harmônico. 
+            Você começa a <em>adivinhar</em> o próximo acorde de uma música. 
+            Seu ouvido harmonioso começa a se desenvolver. 
+            No baixo, você entende por que o baixo resolve de certas formas — 
+            ele está simplesmente movendo entre graus do campo.
+        </p>
+        </div>
+    </section>
+
+    <hr class="chapter-divider" />
+
+    <!-- ═══════════════════════════════════════
+        CAPÍTULO 7 — FUNÇÕES HARMÔNICAS
+    ════════════════════════════════════════ -->
+    <section class="chapter" id="cap7">
+        <div class="chapter-header">
+        <div class="chapter-num">Capítulo 07</div>
+        <h2>Funções Harmônicas</h2>
+        <p class="chapter-intro">
+            Cada acorde do campo harmônico tem uma <em>função</em> — um papel emocional e 
+            tensional que ele desempenha dentro da tonalidade.
+        </p>
+        </div>
+
+        <h3>As 3 Grandes Funções</h3>
+        <p>
+        Independente da tonalidade, os 7 acordes do campo harmônico se agrupam em 
+        <strong>3 funções</strong>:
+        </p>
+
+        <div class="tbl-wrap">
+        <table>
+            <thead>
+            <tr><th>Função</th><th>Graus</th><th>Sensação</th><th>Em Dó Maior</th></tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td><strong style="color: var(--green);">Tônica (T)</strong></td>
+                <td>I, III, VI</td>
+                <td>Repouso, estabilidade, "em casa"</td>
+                <td>C, Em, Am</td>
+            </tr>
+            <tr>
+                <td><strong style="color: var(--blue);">Subdominante (S)</strong></td>
+                <td>II, IV</td>
+                <td>Movimento, preparação, "indo para algum lugar"</td>
+                <td>Dm, F</td>
+            </tr>
+            <tr>
+                <td><strong style="color: var(--red);">Dominante (D)</strong></td>
+                <td>V, VII</td>
+                <td>Tensão máxima, "quer voltar para casa"</td>
+                <td>G, B°</td>
+            </tr>
+            </tbody>
+        </table>
+        </div>
+
+        <h3>A Cadência — o movimento mais fundamental da harmonia</h3>
+        <p>
+        Uma <strong>cadência</strong> é o movimento de um acorde para outro que cria sensação 
+        de conclusão ou pausa. A cadência mais poderosa de toda a música ocidental é a 
+        <strong>Dominante → Tônica</strong> (V → I):
+        </p>
+
+        <div class="box example">
+        <div class="box-title">Por que V → I é tão forte?</div>
+        <p>
+            O acorde V (dominante) contém um intervalo de <strong>trítono</strong> 
+            (o intervalo mais tenso da tabela do Capítulo 2) entre o 3º e o 7º grau 
+            do acorde. Em Sol7 (em Dó maior), o Si e o Fá formam esse trítono — 
+            Si quer subir para Dó, e Fá quer descer para Mi. 
+            Quando o acorde resolve em Dó, as duas vozes se movem por semitom. 
+            Essa resolução de semitom é o que cria a sensação poderosa de chegada.
+        </p>
+        </div>
+
+        <h3>Tipos de Cadência</h3>
+
+        <div class="tbl-wrap">
+        <table>
+            <thead>
+            <tr><th>Cadência</th><th>Movimento</th><th>Sensação</th></tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td><strong>Autêntica perfeita</strong></td>
+                <td>V → I (com fundamental no baixo)</td>
+                <td>Conclusão total. "Acabou."</td>
+            </tr>
+            <tr>
+                <td><strong>Autêntica imperfeita</strong></td>
+                <td>V → I (inversão ou acorde aberto)</td>
+                <td>Conclusão, mas levemente suspensa</td>
+            </tr>
+            <tr>
+                <td><strong>Plagal</strong></td>
+                <td>IV → I</td>
+                <td>Suave, religiosa. O "Amém" dos hinos.</td>
+            </tr>
+            <tr>
+                <td><strong>Suspensa (Half)</strong></td>
+                <td>I → V (ou II → V)</td>
+                <td>Pausa, vírgula musical, espera</td>
+            </tr>
+            <tr>
+                <td><strong>Deceptiva (Evitada)</strong></td>
+                <td>V → VI</td>
+                <td>Surpresa! Esperávamos I, chegou VI.</td>
+            </tr>
+            </tbody>
+        </table>
+        </div>
+
+        <h3>II – V – I: a progressão rainha da MPB e do Jazz</h3>
+        <p>
+        A progressão <strong>II – V – I</strong> combina as três funções em sequência: 
+        Subdominante (II) → Dominante (V) → Tônica (I). É o movimento harmônico 
+        mais estudado do jazz e está presente em 80% das músicas de bossa nova e MPB sofisticada.
+        </p>
+
+        <div class="box example">
+        <div class="box-title">II – V – I em Dó Maior com Tétrades</div>
+        <p style="font-size:16px; font-family:'JetBrains Mono',monospace; color:var(--gold-light); line-height:2;">
+            Dm7 &nbsp;→&nbsp; G7 &nbsp;→&nbsp; Cmaj7
+        </p>
+        <p style="color:var(--text-muted); margin-top: 10px;">
+            Dm7 prepara a tensão. G7 maximiza a tensão (com trítono Si↔Fá). 
+            Cmaj7 resolve com aquele som "chegamos" luminoso e suave. 
+            Ouça qualquer música da Bossa Nova — você vai identificar esse movimento em quase todas.
+        </p>
+        </div>
+    </section>
+
+    <hr class="chapter-divider" />
+
+    <!-- ═══════════════════════════════════════
+        CAPÍTULO 8 — HARMONIZAÇÃO
+    ════════════════════════════════════════ -->
+    <section class="chapter" id="cap8">
+        <div class="chapter-header">
+        <div class="chapter-num">Capítulo 08</div>
+        <h2>Harmonização</h2>
+        <p class="chapter-intro">
+            Harmonizar é escolher os acordes que acompanham uma melodia. 
+            É a habilidade de transformar uma sequência de notas em uma música completa.
+        </p>
+        </div>
+
+        <h3>Como Harmonizar uma Melodia</h3>
+        <p>
+        A regra básica é: para cada nota da melodia, escolha um acorde do campo harmônico 
+        que <strong>contenha aquela nota</strong>. Em Dó maior, a nota Dó aparece nos acordes 
+        C (I), F (IV) e Am (VI). Você escolhe qual usar com base no contexto e no efeito desejado.
+        </p>
+
+        <div class="box example">
+        <div class="box-title">Exemplo: Harmonizando a nota Mi em Dó Maior</div>
+        <p>Mi aparece nos acordes: <strong>C</strong> (I – Mi é a 3ª), <strong>Em</strong> (III – Mi é a fundamental), <strong>Am</strong> (VI – Mi é a 5ª). Cada opção dá uma cor diferente à melodia.</p>
+        </div>
+
+        <h3>Tensões — Além da Tríade</h3>
+        <p>
+        Acordes de 4, 5 ou 6 notas adicionam <strong>tensões</strong> que enriquecem a harmonia. 
+        São as 7ª, 9ª, 11ª e 13ª — extensões que continuam empilhando terças acima da tríade:
+        </p>
+
+        <div class="tbl-wrap">
+        <table>
+            <thead>
+            <tr><th>Tensão</th><th>Distância da fund.</th><th>Efeito</th><th>Símbolo</th></tr>
+            </thead>
+            <tbody>
+            <tr><td><strong>Sétima (7)</strong></td><td>11 ou 10 semitons</td><td>Suaviza, aprofunda</td><td>CM7, C7, Cm7</td></tr>
+            <tr><td><strong>Nona (9)</strong></td><td>14 semitons</td><td>Cor, sofisticação</td><td>C9, Cadd9</td></tr>
+            <tr><td><strong>Décima primeira (11)</strong></td><td>17 semitons</td><td>Suspenso, aberto</td><td>Csus4, C11</td></tr>
+            <tr><td><strong>Décima terceira (13)</strong></td><td>21 semitons</td><td>Jazz, sofisticado</td><td>C13</td></tr>
+            </tbody>
+        </table>
+        </div>
+
+        <h3>Baixo Pedal e Baixo Ostinato</h3>
+        <p>
+        <strong>Baixo pedal</strong> — o baixo mantém uma nota fixa enquanto os acordes acima mudam. 
+        Cria tensão crescente ou sensação hipnótica. Muito usado em música progressiva e clássica.
+        </p>
+        <p>
+        <strong>Ostinato</strong> — o baixo repete um padrão rítmico/melódico fixo em loop, 
+        como base sobre a qual a harmonia se desenvolve. Base de muitos grooves de funk e reggae.
+        </p>
+
+        <div class="box instrument">
+        <div class="box-title">O Papel do Baixo na Harmonização</div>
+        <p>
+            O baixo não apenas "acompanha" — ele <strong>define a harmonia</strong>. 
+            Se o guitarrista toca F (Fá maior) e o baixista toca Dó, o acorde soado 
+            pelo conjunto não é mais F — é F/C (Fá com baixo em Dó). 
+            O baixista tem poder de reinterpretar qualquer acorde simplesmente mudando a nota no grave.
+        </p>
+        </div>
+    </section>
+
+    <hr class="chapter-divider" />
+
+    <!-- ═══════════════════════════════════════
+        CAPÍTULO 9 — MODOS
+    ════════════════════════════════════════ -->
+    <section class="chapter" id="cap9">
+        <div class="chapter-header">
+        <div class="chapter-num">Capítulo 09</div>
+        <h2>Modos Gregos</h2>
+        <p class="chapter-intro">
+            Os modos são diferentes "perspectivas" de uma mesma escala. 
+            Cada modo começa em um grau diferente e tem um caráter emocional único.
+        </p>
+        </div>
+
+        <h3>O que são os Modos?</h3>
+        <p>
+        Se Dó maior usa as notas <strong>C D E F G A B</strong>, podemos criar 7 modos 
+        começando cada escala em um grau diferente mas usando as mesmas notas:
+        </p>
+
+        <div class="tbl-wrap">
+        <table>
+            <thead>
+            <tr><th>Modo</th><th>Começa no grau</th><th>Notas (em Dó)</th><th>Caráter</th><th>Muito usado em</th></tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td><strong>Jônio</strong></td>
+                <td>I (Dó)</td>
+                <td>C D E F G A B</td>
+                <td>Alegre, luminoso — a escala maior</td>
+                <td>Pop, rock, gospel</td>
+            </tr>
+            <tr>
+                <td><strong>Dório</strong></td>
+                <td>II (Ré)</td>
+                <td>D E F G A B C</td>
+                <td>Menor com 6ª maior — suave, jazz-like</td>
+                <td>Jazz, funk, Dorian Soul</td>
+            </tr>
+            <tr>
+                <td><strong>Frígio</strong></td>
+                <td>III (Mi)</td>
+                <td>E F G A B C D</td>
+                <td>Exótico, flamenco, tenso</td>
+                <td>Metal, flamenco, música árabe</td>
+            </tr>
+            <tr>
+                <td><strong>Lídio</strong></td>
+                <td>IV (Fá)</td>
+                <td>F G A B C D E</td>
+                <td>Dreamlike, flutuante, mágico</td>
+                <td>Trilhas sonoras, Joe Satriani</td>
+            </tr>
+            <tr>
+                <td><strong>Mixolídio</strong></td>
+                <td>V (Sol)</td>
+                <td>G A B C D E F</td>
+                <td>Maior com 7m — bluesy, folk, robusto</td>
+                <td>Blues, rock, música celta</td>
+            </tr>
+            <tr>
+                <td><strong>Eólio</strong></td>
+                <td>VI (Lá)</td>
+                <td>A B C D E F G</td>
+                <td>Melancólico, profundo — a escala menor</td>
+                <td>Rock, metal, baladas</td>
+            </tr>
+            <tr>
+                <td><strong>Lócrio</strong></td>
+                <td>VII (Si)</td>
+                <td>B C D E F G A</td>
+                <td>Muito tenso, instável, sombrio</td>
+                <td>Metal extremo, harmonia avançada</td>
+            </tr>
+            </tbody>
+        </table>
+        </div>
+
+        <div class="box analogy">
+        <div class="box-title">Analogia da Luz</div>
+        <p>
+            Se as 7 notas de Dó maior fossem uma luz branca, cada modo seria o resultado de 
+            passar essa luz por um prisma diferente — o mesmo espectro de notas, 
+            mas visto por ângulos diferentes, criando cores completamente distintas.
+        </p>
+        </div>
+
+        <h3>Dório — o Modo mais Usado no Rock e Jazz</h3>
+        <p>
+        O modo Dório (Re D E F G A B C) é a escala menor natural com o 6º grau elevado. 
+        Isso dá uma qualidade "suave" à melancolia. Exemplos famosos:
+        </p>
+        <p>
+        <strong>So What</strong> (Miles Davis), <strong>Oye Como Va</strong> (Santana), 
+        <strong>Smoke on the Water</strong> (Deep Purple), <strong>Scarborough Fair</strong>.
+        </p>
+
+        <h3>Mixolídio — o Modo do Rock e do Blues</h3>
+        <p>
+        O Mixolídio (G A B C D E F) é como a escala maior mas com a 7ª abaixada. 
+        Isso cria aquela qualidade "bluesy" do rock clássico. 
+        <strong>Sweet Home Chicago</strong>, <strong>Norwegian Wood</strong>, 
+        <strong>Hey Joe</strong> (Jimi Hendrix) — todos Mixolídio.
+        </p>
+    </section>
+
+    <hr class="chapter-divider" />
+
+    <!-- ═══════════════════════════════════════
+        CAPÍTULO 10 — HARMONIA AVANÇADA
+    ════════════════════════════════════════ -->
+    <section class="chapter" id="cap10">
+        <div class="chapter-header">
+        <div class="chapter-num">Capítulo 10</div>
+        <h2>Harmonia Avançada</h2>
+        <p class="chapter-intro">
+            Modulação, empréstimo modal, dominantes secundárias e substituições. 
+            As ferramentas que os compositores usam para criar surpresa, movimento e profundidade.
+        </p>
+        </div>
+
+        <h3>Modulação — Trocando de Tonalidade</h3>
+        <p>
+        <strong>Modular</strong> é mover a música de uma tonalidade para outra durante a música. 
+        Cria sensação de energia, elevação ou mudança de clima. 
+        Existem três formas principais:
+        </p>
+
+        <div class="tbl-wrap">
+        <table>
+            <thead>
+            <tr><th>Tipo</th><th>Como funciona</th><th>Sensação</th></tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td><strong>Direta (Brusca)</strong></td>
+                <td>A música simplesmente muda de tom, sem preparação</td>
+                <td>Surpresa, choque, renovação</td>
+            </tr>
+            <tr>
+                <td><strong>Preparada (Pivot)</strong></td>
+                <td>Um acorde "pivô" pertence a ambas as tonalidades e serve de ponte</td>
+                <td>Suave, orgânica, natural</td>
+            </tr>
+            <tr>
+                <td><strong>Por Dominante</strong></td>
+                <td>Usa o acorde V da nova tonalidade para preparar a chegada</td>
+                <td>Direcional, claro, intencional</td>
+            </tr>
+            </tbody>
+        </table>
+        </div>
+
+        <h3>Dominante Secundária</h3>
+        <p>
+        A <strong>dominante secundária</strong> é o uso de um acorde V de um grau que 
+        <em>não é a tônica</em>. Qualquer grau do campo harmônico pode ter seu próprio V, 
+        criando uma mini-resolução para aquele grau.
+        </p>
+
+        <div class="box example">
+        <div class="box-title">Exemplo em Dó Maior</div>
+        <p>
+            Normalmente o V de Dó M é G7. Mas posso usar V/II (dominante do IIº grau): 
+            o V de Ré é A7. Se toco <strong>A7 → Dm</strong> dentro de Dó maior, 
+            crio uma resolução poderosa para o Ré menor sem sair da tonalidade. 
+            Isso é dominante secundária — <strong>V/II = A7</strong>.
+        </p>
+        </div>
+
+        <h3>Empréstimo Modal</h3>
+        <p>
+        O <strong>empréstimo modal</strong> acontece quando você usa acordes de uma tonalidade 
+        paralela (a menor de mesma fundamental) dentro da tonalidade maior, ou vice-versa. 
+        É o que dá aquele sabor inesperado e sofisticado a certas músicas.
+        </p>
+
+        <div class="box example">
+        <div class="box-title">Empréstimo Clássico: IV menor em tonalidade Maior</div>
+        <p>
+            Em Dó maior, o IV é Fá maior. Mas o IV de Dó <em>menor</em> é Fá menor. 
+            Tocar <strong>C – F – Fm – C</strong> (emprestando Fm do modo menor) 
+            cria aquela sensação melancólica inesperada que você ouve em 
+            Let It Be (Beatles), Hello (Adele), e centenas de outras músicas.
+        </p>
+        </div>
+
+        <h3>Substituição de Trítono</h3>
+        <p>
+        No jazz, o acorde dominante (V7) pode ser substituído por um dominante 
+        a um trítono de distância — chamado de <strong>substituição de trítono</strong> (SubV). 
+        Em Dó maior, G7 pode ser substituído por D♭7, pois os dois compartilham 
+        o mesmo trítono (Si♭ e Mi / Fá).
+        </p>
+
+        <div class="box instrument">
+        <div class="box-title">Para quando estudar estes temas</div>
+        <p>
+            Dominante secundária e empréstimo modal são intermediários — 
+            estude-os depois de dominar o campo harmônico e as funções (Caps. 6 e 7). 
+            Substituição de trítono é jazz avançado — deixe para quando você já tiver 
+            fluência nas progressões II-V-I e ouvir a tensão dos acordes dominantes claramente.
+        </p>
+        </div>
+    </section>
+
+    <hr class="chapter-divider" />
+
+    <!-- ═══════════════════════════════════════
+        FONTES & RECURSOS
+    ════════════════════════════════════════ -->
+    <section class="chapter" id="fontes">
+        <div class="chapter-header">
+        <div class="chapter-num">Recursos</div>
+        <h2>Fontes, Livros e Plataformas</h2>
+        <p class="chapter-intro">
+            Uma curadoria dos melhores materiais para cada nível — do iniciante ao avançado, 
+            em português e inglês.
+        </p>
+        </div>
+
+        <h3>Livros Fundamentais</h3>
+        <div class="sources">
+        <div class="sources-title">Livros Recomendados</div>
+
+        <div class="source-item">
+            <span class="source-type livro">LIVRO</span>
+            <div class="source-info">
+            <strong>Harmonia Funcional — Ian Guest</strong>
+            <span>O livro de referência de harmonia no Brasil. Cobre do básico ao avançado com linguagem acessível. Dois volumes (Harmonia 1 e Harmonia 2). Indispensável para quem quer estudar harmonia a sério em português.</span>
+            </div>
+        </div>
+
+        <div class="source-item">
+            <span class="source-type livro">LIVRO</span>
+            <div class="source-info">
+            <strong>Teoria Musical — Bohumil Med</strong>
+            <span>O livro de teoria musical mais usado em conservatórios brasileiros. Cobre solfejo, intervalos, escalas, ritmo e harmonia de forma sistemática e detalhada. Ótimo para quem quer formalizar o estudo.</span>
+            </div>
+        </div>
+
+        <div class="source-item">
+            <span class="source-type livro">LIVRO</span>
+            <div class="source-info">
+            <strong>A Música da Guitarra — Carlos Almada (Série)</strong>
+            <span>Série voltada para guitarristas/violonistas brasileiros. Aborda harmonia, improvisação e arranjo com foco no instrumento de cordas. Muito prático e aplicado.</span>
+            </div>
+        </div>
+
+        <div class="source-item">
+            <span class="source-type livro">LIVRO</span>
+            <div class="source-info">
+            <strong>Tonal Harmony — Kostka, Payne & Almén</strong>
+            <span>[Inglês] O livro universitário padrão de harmonia tonal nos EUA. Extremamente detalhado, cobre do básico ao romantismo. Ideal para quem quer o nível universitário formal.</span>
+            </div>
+        </div>
+
+        <div class="source-item">
+            <span class="source-type livro">LIVRO</span>
+            <div class="source-info">
+            <strong>The Berklee Book of Jazz Harmony — Joe Mulholland</strong>
+            <span>[Inglês] Berklee College of Music. O melhor livro de harmonia jazz disponível. Cobre modos, empréstimo modal, substituições e harmonia avançada de forma clara.</span>
+            </div>
+        </div>
+        </div>
+
+        <h3>Plataformas Online (PT-BR)</h3>
+        <div class="sources">
+        <div class="sources-title">Sites e Canais em Português</div>
+
+        <div class="source-item">
+            <span class="source-type video">CANAL</span>
+            <div class="source-info">
+            <strong>Teoria Musical — Canal YouTube de Roberto Carboni</strong>
+            <span>Canal dedicado à teoria musical em português, com aulas gratuitas sobre intervalos, escalas, campo harmônico e harmonia. Linguagem clara e bem estruturada.</span>
+            </div>
+        </div>
+
+        <div class="source-item">
+            <span class="source-type video">CANAL</span>
+            <div class="source-info">
+            <strong>Cifra Club — Canal YouTube e Site cifraclub.com.br</strong>
+            <span>Maior plataforma musical do Brasil. Tem aulas de teoria musical gratuitas, cifras de quase toda música em português e inglês, e um curso estruturado de teoria. Ponto de partida excelente.</span>
+            </div>
+        </div>
+
+        <div class="source-item">
+            <span class="source-type video">CANAL</span>
+            <div class="source-info">
+            <strong>Escola de Música Online (EMO) / Colégio de Música</strong>
+            <span>Cursos estruturados de teoria musical, harmonia e instrumento em português. Custo acessível, com certificação e progressão clara de nível.</span>
+            </div>
+        </div>
+
+        <div class="source-item">
+            <span class="source-type site">SITE</span>
+            <div class="source-info">
+            <strong>Teoria.com.br</strong>
+            <span>Site brasileiro de teoria musical gratuito. Cobre intervalos, escalas, acordes e solfejo. Bom complemento textual para os livros.</span>
+            </div>
+        </div>
+
+        <div class="source-item">
+            <span class="source-type video">CANAL</span>
+            <div class="source-info">
+            <strong>Prof. José Henrique Padovani (YouTube)</strong>
+            <span>Professor universitário, aulas aprofundadas de teoria musical e contraponto. Indicado para nível intermediário a avançado, com rigor acadêmico e linguagem clara.</span>
+            </div>
+        </div>
+        </div>
+
+        <h3>Plataformas Online (Inglês — Alto Nível)</h3>
+        <div class="sources">
+        <div class="sources-title">Recursos em Inglês</div>
+
+        <div class="source-item">
+            <span class="source-type site">SITE</span>
+            <div class="source-info">
+            <strong>musictheory.net</strong>
+            <span>O melhor site gratuito de teoria musical do mundo. Aulas interativas, exercícios, e cobertura completa do básico ao avançado. Interface simples e didática.</span>
+            </div>
+        </div>
+
+        <div class="source-item">
+            <span class="source-type site">SITE</span>
+            <div class="source-info">
+            <strong>teoria.com (inglês/espanhol)</strong>
+            <span>Exercícios interativos de solfejo, leitura e intervalos. Ótimo para treinar o ouvido (ear training) — habilidade fundamental para qualquer músico.</span>
+            </div>
+        </div>
+
+        <div class="source-item">
+            <span class="source-type video">CURSO</span>
+            <div class="source-info">
+            <strong>Adam Neely — Canal YouTube</strong>
+            <span>[Inglês] Um dos melhores canais de teoria musical do mundo. Aborda desde fundamentos até questões filosóficas e avançadas da harmonia. Alto nível, mas muito acessível.</span>
+            </div>
+        </div>
+
+        <div class="source-item">
+            <span class="source-type video">CURSO</span>
+            <div class="source-info">
+            <strong>12tone — Canal YouTube</strong>
+            <span>[Inglês] Análises aprofundadas de músicas usando teoria musical. Ótimo para ver como teoria se aplica em músicas reais — Beatles, Radiohead, jazz, etc.</span>
+            </div>
+        </div>
+
+        <div class="source-item">
+            <span class="source-type site">APP</span>
+            <div class="source-info">
+            <strong>Tenuto (iOS/Android) e Teoria.com</strong>
+            <span>Aplicativos de ear training (treinamento auditivo). Fundamental para que a teoria não fique apenas no papel — você precisa ouvir os intervalos e acordes para internalizá-los.</span>
+            </div>
+        </div>
+        </div>
+
+        <h3>Ordem de Estudo Recomendada</h3>
+        <div class="box tip">
+        <div class="box-title">Roteiro para os Próximos 12 Meses</div>
+        <p><strong>Meses 1-2:</strong> Capítulos 1 e 2 deste guia + musictheory.net (lições 1-10) + identificação das notas no braço do violão.</p>
+        <p><strong>Meses 3-4:</strong> Capítulos 3 e 4 + Teoria Musical (Bohumil Med, cap. 1-8) + praticar as escalas maior e menor no violão.</p>
+        <p><strong>Meses 5-6:</strong> Capítulo 5 + formação de acordes + Harmonia Funcional vol.1 (Ian Guest) cap. 1-6.</p>
+        <p><strong>Meses 7-9:</strong> Capítulos 6 e 7 + campo harmônico maior e menor + aplicar em músicas reais que você toca.</p>
+        <p><strong>Meses 10-12:</strong> Capítulos 8, 9 e 10 + Harmonia Funcional vol.1 completo + ear training diário (10 min/dia).</p>
+        </div>
+    </section>
+
+    <div class="footer">
+        ♩ Teoria Musical — Do Zero ao Avançado &nbsp;·&nbsp; Referências: Ian Guest, Bohumil Med, Kostka & Payne, Berklee College of Music &nbsp;·&nbsp; 2025
+    </div>
+
+    </main>
+
+    <script>
+    // Progress bar
+    window.addEventListener('scroll', () => {
+        const scrolled = (window.scrollY / (document.body.scrollHeight - window.innerHeight)) * 100;
+        document.getElementById('progress').style.width = scrolled + '%';
+    });
+
+
+    // Active nav on scroll
+    const sections = document.querySelectorAll('section.chapter, .hero');
+    const navItems = document.querySelectorAll('.nav-item');
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            const id = entry.target.id;
+            navItems.forEach(item => {
+            item.classList.remove('active');
+            if (item.getAttribute('href') === '#' + id) {
+                item.classList.add('active');
+            }
+            });
+        }
+        });
+    }, { threshold: 0.2 });
+
+    sections.forEach(s => observer.observe(s));
+
+    // Fade-in on scroll
+    const chapters = document.querySelectorAll('.chapter');
+    const fadeObserver = new IntersectionObserver((entries) => {
+        entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+    }, { threshold: 0.08 });
+    chapters.forEach(c => fadeObserver.observe(c));
+
+    // Close sidebar on mobile link click
+    document.querySelectorAll('.nav-item').forEach(item => {
+        item.addEventListener('click', () => {
+        document.getElementById('sidebar').classList.remove('open');
+        });
+    });
+    </script>
+    <script src="audio.js"></script>
+</body>
+</html>
